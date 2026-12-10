@@ -1,0 +1,9 @@
+{
+  "name": "vision-database",
+  "description": "展望醫療系統 HIS 資料庫知識技能。定位病患、處方、檢驗、預約、庫存等 DBF 資料表與代碼，並支援 VFP 查詢與報表開發。",
+  "version": "2.1.0",
+  "author": {
+    "name": "leon"
+  },
+  "keywords": ["medical", "his", "database", "vision", "展望", "診所"]
+}

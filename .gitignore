@@ -1,0 +1,26 @@
+# Local Claude Code config (not part of plugin distribution)
+.claude/settings.local.json
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local secrets
+.env
+.env.*
+
+# Build artifacts and packaged outputs
+build/
+dist/
+*.skill
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

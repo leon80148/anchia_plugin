@@ -1,0 +1,107 @@
+{
+  "name": "leon-claude-plugins",
+  "owner": {
+    "name": "leon"
+  },
+  "plugins": [
+    {
+      "name": "health-education-writer",
+      "source": "./health-education-writer",
+      "description": "生成有溫度且專業可信的醫療衛教文章。涵蓋衛教文章、IG/FB 貼文、影片稿、症狀科普、紅旗警示、自我照護建議等內容類型。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "medical-poster-prompts",
+      "source": "./medical-poster-prompts",
+      "description": "將醫學文章、衛教內容與公共衛生訊息轉換成安全、可讀、來源感知的醫療衛教海報生圖提示詞。",
+      "version": "1.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "lora-training-prompts",
+      "source": "./lora-training-prompts",
+      "description": "生成一致性 AI 圖像提示詞用於 LoRA 訓練資料集。支援角色一致性、多姿態、多角度、多表情的訓練提示詞生成。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "quickstart-doc-writer",
+      "source": "./quickstart-doc-writer",
+      "description": "產出 app、工具或機器的快速上手說明文件。輸出純 Markdown 格式，含圖片描述佔位符。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "viral-app-builder",
+      "source": "./viral-app-builder",
+      "description": "跨平台爆款 App 全生命週期開發助手。涵蓋創意發想、市場驗證、MVP 規劃、UI/UX 設計、程式開發、測試迭代、成長黑客策略、營利模式到規模化擴展。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "nhs-pportal-screening",
+      "source": "./nhs-pportal-screening",
+      "description": "國健署預防保健篩檢資格查詢系統（pportal.hpa.gov.tw）。包含登入流程、篩檢資格查詢、健保卡資料讀取、Web 自動化整合設計模式。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "vision-database",
+      "source": "./vision-database",
+      "description": "展望醫療系統 HIS 資料庫知識技能。定位病患、處方、檢驗、預約、庫存等 DBF 資料表與代碼，並支援 VFP 查詢與報表開發。",
+      "version": "2.1.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "nhri-risk-plugin",
+      "source": "./nhri-risk-plugin",
+      "description": "國衛院 NHRI V4 健康風險評估系統。涵蓋 CHD、中風、高血壓、糖尿病、MACE 五大疾病風險模型的公式規格、輸入驗證、風險計算、API 適配器產生。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "nhi-ic-card",
+      "source": "./nhi-ic-card",
+      "description": "健保IC卡讀卡整合技能。涵蓋 BhpNhi.dll API 開發、回應碼解碼、成健/BC肝篩檢工作流程、IC卡欄位結構、資料上傳格式2.0。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "medical-content-team",
+      "source": "./medical-content-team",
+      "description": "醫療內容創作 Agent 團隊協作系統。包含主持人、醫學記者、科學審查員、病人代言人、魔鬼代言人、流量獵人等 6 個 Agent。",
+      "version": "2.0.0",
+      "author": {
+        "name": "leon"
+      }
+    },
+    {
+      "name": "continuous-learning",
+      "source": "./continuous-learning",
+      "description": "Instinct-based 自動學習系統。透過 hooks 觀察工具使用，自動偵測模式並產生 instincts（學習行為），含信心度評分與進化機制。",
+      "version": "1.0.0",
+      "author": {
+        "name": "leon"
+      }
+    }
+  ]
+}
